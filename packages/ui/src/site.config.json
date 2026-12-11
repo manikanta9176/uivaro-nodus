@@ -1,0 +1,16 @@
+{
+  "id": "nodus",
+  "name": "Nodus",
+  "tagline": "Your infrastructure, connected",
+  "description": "Nodus is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "url": "https://nodus.manikanta.net",
+  "repository": "https://github.com/manikanta9176/uivaro-nodus",
+  "supportUrl": "https://github.com/manikanta9176/uivaro-nodus/issues",
+  "operator": "Uivaro",
+  "demoOnly": true,
+  "backend": "dflow",
+  "theme": {
+    "background": "#101116",
+    "accent": "#b4a0ff"
+  }
+}
