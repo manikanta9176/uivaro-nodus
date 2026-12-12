@@ -1,6 +1,6 @@
 # Nodus
 
-> Nodus is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+> A dark deployment canvas with resource inspection, staged changes, databases and a server-side dflow API adapter.
 
 Mode: public demo; no real account or infrastructure operations
 
